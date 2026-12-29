@@ -175,7 +175,7 @@ Close the Excel file before you run it, because the file is replaced each time. 
 - **Simple tax rules.** GST-free billing for overseas clients has conditions of its own. TDS is 10% for every Indian client here, but some payments have other rules.
 - **Fees are paid by invoice.** In share and bond issues, banks often take the fee out of the money raised.
 - **Chosen limits.** The approval amounts, the 10% estimate limit and the 10, 15 and 30-day targets are choices made for this project, not a bank's policy.
-- **Tested on Linux** with Python 3.
+- **Tested on Linux and Windows 11** with Python 3. Not yet tested on Mac.
 
 ---
 
