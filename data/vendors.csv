@@ -1,0 +1,9 @@
+vendor_id,vendor_name,vendor_type,bill_within_days,pay_within_days
+V01,Rukhmabai & Sen Advocates,Law firm,21,30
+V02,Tallgrass Legal,Law firm,30,30
+V03,Merrow Pike Solicitors,Law firm,21,45
+V04,Inkwell Offer Printers,Printer,10,30
+V05,Vaultleaf Data Rooms,Data room,7,15
+V06,Milepost Roadshows,Roadshow travel,14,30
+V07,Ledgerstone Diligence,Accounting checks,21,30
+V08,Clearquill Trustees,Debenture trustee,14,30

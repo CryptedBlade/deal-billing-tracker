@@ -1,0 +1,25 @@
+deal_id,deal_name,client_id,product,description,banker,expense_cap,status
+D01,Project Saffron,C01,M&A,Sale of the spice business,Naina Kapadia,6000000,FINISHED
+D02,Project Kiln,C02,M&A,Purchase of a smelter,Ishaan Vora,5000000,FINISHED
+D03,Project Antenna,C03,ECM,Share sale to large investors,Devika Pillai,4500000,FINISHED
+D04,Project Doorstep,C04,DCM,Five-year bond,Arnav Ghosh,2000000,FINISHED
+D05,Project Pulp,C05,ECM,Rights issue,Devika Pillai,3500000,FINISHED
+D06,Project Dewdrop,C06,ECM,First listing of shares,Rohit Salian,9000000,FINISHED
+D07,Project Gantry,C07,DCM,Ten-year bond,Zoya Merchant,2500000,FINISHED
+D08,Project Loom,C08,M&A,Merger with a yarn maker,Ishaan Vora,4500000,OPEN
+D09,Project Lighthouse,C09,M&A,Purchase of an Indian lender's stake,Naina Kapadia,7000000,FINISHED
+D10,Project Fenwick,C10,ECM,Block sale of listed shares,Rohit Salian,3000000,FINISHED
+D11,Project Tabla,C11,ECM,First listing of shares,Devika Pillai,8000000,OPEN
+D12,Project Glacier,C12,DCM,Green bond,Arnav Ghosh,3000000,FINISHED
+D13,Project Haveli,C13,M&A,Sale of three hotels,Naina Kapadia,3000000,FINISHED
+D14,Project Petri,C14,ECM,Share sale to large investors,Rohit Salian,4000000,FINISHED
+D15,Project Anchor,C15,DCM,Three-year bond,Zoya Merchant,1800000,FINISHED
+D16,Project Spanner,C16,M&A,Purchase of a rival,Ishaan Vora,4000000,OPEN
+D17,Project Mangal,C17,ECM,Share sale to large investors,Devika Pillai,4000000,FINISHED
+D18,Project Bogie,C18,M&A,Joint venture in India,Ishaan Vora,5500000,OPEN
+D19,Project Slate,C19,DCM,Seven-year bond,Zoya Merchant,2200000,FINISHED
+D20,Project Brine,C20,DCM,Infrastructure bond,Arnav Ghosh,3000000,FINISHED
+D21,Project Doorstep II,C04,DCM,Second bond of the year,Zoya Merchant,2000000,FINISHED
+D22,Project Kiln Bond,C02,DCM,Bond to fund the smelter,Arnav Ghosh,2500000,FINISHED
+D23,Project Gantry Rights,C07,ECM,Rights issue,Devika Pillai,3500000,OPEN
+D24,Project Dewdrop Buy,C06,M&A,Purchase of a soap brand,Ishaan Vora,4500000,OPEN

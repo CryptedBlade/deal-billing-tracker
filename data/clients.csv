@@ -1,0 +1,21 @@
+client_id,client_name,state,country,days_to_pay,compliance,contact_name,contact_email
+C01,Vellanoor Agro Foods,Kerala,India,30,CLEARED,Farhan Qazi,farhan@vellanoor.example
+C02,Tamrakar Copper Works,Maharashtra,India,30,CLEARED,Meher Contractor,meher@tamrakar.example
+C03,Neelgiri Orbit Telecom,Karnataka,India,30,CLEARED,Kabir Sethi,kabir@neelgiri.example
+C04,Saanjhi Home Finance,Delhi,India,15,CLEARED,Ritu Bhatt,ritu@saanjhi.example
+C05,Quillmark Paper Mills,Gujarat,India,45,CLEARED,Tejas Naik,tejas@quillmark.example
+C06,Ombrelle Skincare,Maharashtra,India,30,CLEARED,Leela Menon,leela@ombrelle.example
+C07,Dhruvtara Logistics Parks,Maharashtra,India,30,CLEARED,Jonah Dsouza,jonah@dhruvtara.example
+C08,Hexaloom Textiles,Tamil Nadu,India,45,CLEARED,Anvi Rao,anvi@hexaloom.example
+C09,Brightwell Harbour Capital,,Singapore,30,CLEARED,Farhan Qazi,farhan@brightwell.example
+C10,Kestrel Fen Partners,,United Kingdom,30,CLEARED,Meher Contractor,meher@kestrel.example
+C11,Mridang Audio Devices,Karnataka,India,30,CLEARED,Kabir Sethi,kabir@mridang.example
+C12,Pahadi Hydro Power,Himachal Pradesh,India,30,CLEARED,Ritu Bhatt,ritu@pahadi.example
+C13,Zaffran Hotels,Rajasthan,India,30,CLEARED,Tejas Naik,tejas@zaffran.example
+C14,Lotuspond Diagnostics,Telangana,India,30,CLEARED,Leela Menon,leela@lotuspond.example
+C15,Coralline Marine Services,Goa,India,30,CLEARED,Jonah Dsouza,jonah@coralline.example
+C16,Ironbark Tools,Haryana,India,45,CLEARED,,
+C17,Suvarna Rekha Jewels,Maharashtra,India,15,CLEARED,Farhan Qazi,farhan@suvarna.example
+C18,Northlight Rail Systems,,Germany,30,PENDING,Meher Contractor,meher@northlight.example
+C19,Banyan Bridge Education,Maharashtra,India,30,CLEARED,Kabir Sethi,kabir@banyan.example
+C20,Tidewell Desalination,Gujarat,India,30,CLEARED,Ritu Bhatt,ritu@tidewell.example

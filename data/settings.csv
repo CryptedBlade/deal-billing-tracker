@@ -1,0 +1,10 @@
+name,value,note
+today,2026-12-28,Report date
+home_state,Maharashtra,Where the made-up bank is registered
+gst_rate,0.18,GST on financial services
+tds_rate,0.1,"Income-tax Act 2025, section 393(1): professional fees"
+invoice_target_days,10,Own target: days from milestone to invoice
+invoice_limit_days,45,"CGST Rules, rule 47: limit for a bank"
+estimate_tolerance,0.1,Own choice: how far a bill may go over its estimate
+dispute_target_days,15,Own target: days to settle a dispute
+recharge_target_days,30,Own target: days to pass a vendor cost to the client

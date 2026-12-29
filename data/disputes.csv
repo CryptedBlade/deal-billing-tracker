@@ -1,0 +1,6 @@
+dispute_id,invoice_id,opened,reason,disputed_net,closed,outcome,credit_net,credit_tax
+DP1,INV-014,2026-09-08,Client thought the filing fee was part of the listing fee,5500000,2026-09-18,INVOICE CORRECT,0,0
+DP2,INV-020,2026-10-01,"Fee worked out on the planned bond size, not the final size",500000,2026-10-12,CREDIT GIVEN,500000,90000
+DP3,INV-028,2026-11-18,"Client says the extra share option was not used, so 10% of the fee is not due",6400000,,OPEN,0,0
+DP4,INV-034,2026-12-10,Client did not agree to the roadshow hotel cost,619600,,OPEN,0,0
+DP5,INV-039,2026-12-21,Law firm bill is far above the estimate the client saw,490000,,OPEN,0,0

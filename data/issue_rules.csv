@@ -1,0 +1,21 @@
+code,issue,priority,owner,next_step
+I1,Fee differs from the engagement letter,HIGH,Billing,Cancel with a credit note and issue the right amount
+I2,Wrong tax,HIGH,Tax,Correct the tax with a credit note and a new invoice
+I3,Milestone invoiced twice,HIGH,Billing,Cancel the second invoice with a credit note
+I4,Issued without every approval,HIGH,Finance head,Get the approval now and record why it was missed
+I5,Prepared and approved by the same person,HIGH,Finance head,Have a second person check it
+I6,"Milestone done, no invoice sent",HIGH,Billing,"Send the invoice, or get the draft approved"
+I7,Invoiced after the 45-day limit,MEDIUM,Tax,"Tell Tax, and find out why it was late"
+I8,Client not cleared by compliance,HIGH,Compliance,Send nothing more until the client is cleared
+I9,No billing contact,LOW,Deal team,Ask the deal team for a name and an email
+V1,Bill over the estimate,MEDIUM,Deal team,Ask the vendor to explain before anyone approves it
+V2,Vendor bill sent twice,HIGH,Billing,Reject the second copy
+V3,Vendor bill is late,MEDIUM,Billing,Ask the vendor for the bill
+V4,Paid without every approval,HIGH,Finance head,Get the approval now and record why it was missed
+V5,Vendor bill unpaid after its due date,MEDIUM,Payments,"Pay it, or tell the vendor why not"
+V6,Cost not passed to the client,HIGH,Billing,Add it to an expense invoice
+V7,Expenses over the client's cap,HIGH,Deal team,"Get the client's written yes, or credit the extra"
+C1,Money received with no matching invoice,HIGH,Payments,Match it using the amount and the payer
+C2,"Paid short, reason not valid",MEDIUM,Billing,Show the client the sum and ask for the rest
+C3,Paid too much,MEDIUM,Payments,"Ask the client: refund, or set against the next invoice"
+D1,Dispute open too long,HIGH,Deal team,Escalate to the banker with both sides' papers
